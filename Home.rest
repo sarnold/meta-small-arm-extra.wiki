@@ -22,10 +22,10 @@ The easiest way to use this layer is via one of the manifest repos:
 
 Each of the above manifests supports multiple OE releases on different branches (typically jethro, krogoth, morty, master, depending on which one).  If you don't find the branch you need, feel free to file a github issue.  Most also provide both a poky layout and an oe-core layout; if you use oe-core it may require DISTRO = "vctlabs" in local.conf.  Also note there are no special image recipes, rather, the example local.conf sets all of the custom build parameters as well as which packages get installed.  The example configs should use the core-image-minimal target; use the variables in local.conf to enable/disable different package groups.
 
-Ways to Try FOSS/Mainline
--------------------------
+Ways to Try FOSS/Mainline Graphics on i.MX6 Boards
+--------------------------------------------------
 
-As mentioned, there are several ways to try the open source/mainline approach without any vendor forks of kernels or proprietary graphics dependencies.  The first/original way by Robert Nelson is documented in the `LinuxOnArm wiki`_ and the packages are available from the repos configured in his debian and ubuntu rootfs'.
+As mentioned, there are several ways to try the open source/mainline approach without any vendor forks of kernels or proprietary graphics dependencies.  The first/original way for etnaviv that I ran across by Robert Nelson is documented in the `LinuxOnArm wiki`_ and the packages are available from the repos configured in his debian and ubuntu rootfs'.
 
 .. _LinuxOnArm wiki: https://eewiki.net/display/linuxonarm/Home
 
