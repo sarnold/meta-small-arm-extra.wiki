@@ -40,7 +40,7 @@ The other two ways are the build-it-yourself approach; the easy/quick-ish way to
 
 .. _Yocto Project: https://www.yoctoproject.org/
 
-Finally, there is the Gentoo way to build it, meaning on the device itself, which is completely doable (including a mostly-hardened profile).  The core support for etnaviv has already been mainlined in the kernel, mesa, and libdrm; as mentioned above, there are ebuilds for the Xorg armada video drivers and headers are available in the `Gentoo arm overlay`_.
+Finally, there is the Gentoo way to build it, meaning on the device itself, which is completely doable (including a mostly-hardened profile).  The core support for etnaviv has already been mainlined in the kernel, mesa, and libdrm; as mentioned above, there are ebuilds for the Xorg armada video drivers and headers in the `Gentoo arm overlay`_.
 
 .. note:: A mostly-hardened profile means you can start from the latest hardened stage3, add a current
           mainline kernel, and enable all of the core hardening features in mainline (new ones appear
