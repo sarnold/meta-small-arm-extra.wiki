@@ -29,7 +29,9 @@ As mentioned, there are several ways to try the open source/mainline approach wi
 
 .. _LinuxOnArm wiki: https://eewiki.net/display/linuxonarm/Home
 
-Note there are both FOSS and more vendor-ish boards documented there, and there is some level of mainline support for both; the primary difference between the two approaches being SPI flash for u-boot on the vendor-ish boards (the nitrogen6 boards from Boundary Devices have one boot-script for booting and one for flashing u-boot).  There are wiki pages for the Wandboard and Udoo open source boards, as well as pages for a couple of SABRE Lite vendor-ish boards.  But wait, there's more!  There are even more examples of each type in the mainline kernel and u-boot, so just follow the process for that type, eg, use the Wandboard page for Cubox-i4-pro or the SABRE Lite page for a nitrogen6x board.
+Note there are both FOSS and more vendor-ish boards documented there, and there is some level of mainline support for both; the primary difference between the two approaches being SPI flash for u-boot on the vendor-ish boards (the nitrogen6 boards from Boundary Devices have one boot-script for booting and one for flashing u-boot).  There are wiki pages for the Wandboard and Udoo open source boards, as well as pages for a couple of SABRE Lite vendor-ish boards.  
+
+But wait, there's more!  There are even more examples of each type of board in the mainline kernel and u-boot, so just follow the process for that type, eg, use the Wandboard page for Cubox-i4-pro or the SABRE Lite page for a nitrogen6x board.  Using the recommended u-boot version/repo from the wiki should be the safest route.
 
 .. _Wandboard page: https://eewiki.net/display/linuxonarm/Wandboard
 .. _SABRE Lite page: https://eewiki.net/display/linuxonarm/i.MX6+SABRE+Lite
